@@ -1,4 +1,4 @@
-#How to add notes:
+How to add notes:
 Go to the dedicated course, then click "add file".
 Then "Create new file".
 Then simply type your name in the box prompted and add "/" then type "Readme.md."
